@@ -1,0 +1,4 @@
+name,email,city
+ Alice ,alice@example.com, Seattle
+Alice,alice@example.com,Seattle
+Bob,,Portland
